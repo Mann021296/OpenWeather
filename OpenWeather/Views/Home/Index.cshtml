@@ -1,0 +1,39 @@
+﻿@{
+    ViewData["Title"] = "Open Weather";
+}
+
+<div class="text-center">
+    <h1>Weather App</h1>
+    
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <input type="text" class="form-control" id="usr" placeholder="Enter city name">
+            <br />
+            
+            <div class="mb-3">
+                <input type="radio" name="format" value="json" checked> JSON
+                <input type="radio" name="format" value="xml"> XML
+            </div>
+            
+            <button type="button" class="btn btn-primary" id="WeatherSearch">Get Weather</button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $("#WeatherSearch").click(function () {
+            var city = $("#usr").val();
+            var format = $("input[name='format']:checked").val();
+            
+            if (city.trim() === "") {
+                alert("Please enter a city name!");
+                return;
+            }
+            
+            var action = format === "xml" ? "WeatherDataXml" : "WeatherData";
+            window.location = "@Url.Action("WeatherData","Home")".replace("WeatherData", action) + "/" + city;
+        });
+    </script>
+}
+

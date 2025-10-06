@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EmmanuelJoshuaPaglin\\Desktop\\OpenWeather\\OpenWeather\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0D9E169-9910-46FB-8772-9E0E38007E4A}|OpenWeather.csproj|c:\\users\\emmanueljoshuapaglin\\desktop\\openweather\\openweather\\services\\iweatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0D9E169-9910-46FB-8772-9E0E38007E4A}|OpenWeather.csproj|solutionrelative:services\\iweatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IWeatherService.cs",
+              "DocumentMoniker": "C:\\Users\\EmmanuelJoshuaPaglin\\Desktop\\OpenWeather\\OpenWeather\\Services\\IWeatherService.cs",
+              "RelativeDocumentMoniker": "Services\\IWeatherService.cs",
+              "ToolTip": "C:\\Users\\EmmanuelJoshuaPaglin\\Desktop\\OpenWeather\\OpenWeather\\Services\\IWeatherService.cs",
+              "RelativeToolTip": "Services\\IWeatherService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:34:35.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

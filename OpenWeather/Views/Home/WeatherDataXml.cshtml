@@ -1,0 +1,61 @@
+@model WeatherDataXml
+@{ Layout = "_Layout"; ViewBag.Title = "Weather Data (XML)";}
+
+<h2>Weather in @Model.City.Name, @Model.City.Country</h2>
+<p><strong>Format:</strong> XML</p>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body text-center">
+                <h3>@Model.Weather.Value</h3>
+                @{
+                    // Convert Kelvin to Celsius
+                    double celsius = Model.Temperature.Value - 273.15;
+                    double fahrenheit = (celsius * 9/5) + 32;
+                }
+                <h1 class="display-4">@Math.Round(celsius, 1)°C</h1>
+                <p class="text-muted">@Math.Round(fahrenheit, 1)°F</p>
+                <p class="text-muted">Original: @Math.Round(Model.Temperature.Value, 1)K</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Weather Details</h5>
+                <p><strong>Humidity:</strong> @Model.Humidity.Value%</p>
+                <p><strong>Pressure:</strong> @Model.Pressure.Value @Model.Pressure.Unit</p>
+                <p><strong>Clouds:</strong> @Model.Clouds.Value% (@Model.Clouds.Name)</p>
+                <p><strong>Visibility:</strong> @(Model.Visibility.Value / 1000) km</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-3">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Wind Information</h5>
+                <p><strong>Speed:</strong> @Model.Wind.Speed.Value @Model.Wind.Speed.Unit (@Model.Wind.Speed.Name)</p>
+                <p><strong>Direction:</strong> @Model.Wind.Direction.Name (@Model.Wind.Direction.Code)</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Location Details</h5>
+                <p><strong>City ID:</strong> @Model.City.Id</p>
+                <p><strong>Coordinates:</strong> @Model.City.Coord.Lat, @Model.City.Coord.Lon</p>
+                <p><strong>Country:</strong> @Model.City.Country</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<br />
+<a asp-action="Index" class="btn btn-primary">Search Again</a>
